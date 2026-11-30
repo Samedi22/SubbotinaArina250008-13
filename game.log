@@ -1,0 +1,1310 @@
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | WARNING | VALIDATION | Некорректный ход компьютера: 'Неизвестный ход'
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 114, in play_round
+    raise ValueError("Некорректный ход компьютера.")
+ValueError: Некорректный ход компьютера.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Бумага'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Бумага
+30.11.2026 09:07:13 | INFO | ROUND | №1 | Игрок=Бумага | Компьютер=Бумага | Результат=draw | Счёт=0:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Ничья | Счёт 0:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Колодец'
+30.11.2026 09:07:13 | WARNING | VALIDATION | Неизвестный ход игрока: 'Колодец'
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 108, in play_round
+    raise ValueError("Выберите Камень, Ножницы или Бумагу.")
+ValueError: Выберите Камень, Ножницы или Бумагу.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 0
+30.11.2026 09:07:13 | WARNING | VALIDATION | Недопустимая цель: 0
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 4
+30.11.2026 09:07:13 | WARNING | VALIDATION | Недопустимая цель: 4
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 11
+30.11.2026 09:07:13 | WARNING | VALIDATION | Недопустимая цель: 11
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: '3'
+30.11.2026 09:07:13 | WARNING | VALIDATION | Недопустимая цель: '3'
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: None
+30.11.2026 09:07:13 | WARNING | VALIDATION | Недопустимая цель: None
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 10
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 10 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.stop | START
+30.11.2026 09:07:13 | INFO | GAME | STOP | Досрочная остановка | Счёт 5:0 | Раундов: 5
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.summary | START
+30.11.2026 09:07:13 | INFO | OUTPUT | Состояние игры: {'target_score': 10, 'player_score': 5, 'computer_score': 0, 'round_number': 5, 'active': False, 'winner': None}
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.summary | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.stop | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:13 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:07:13 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:13 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:13 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:13 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:13 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:13 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:13 | WARNING | VALIDATION | Ход отклонён: игра не активна
+30.11.2026 09:07:13 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 105, in play_round
+    raise RuntimeError("Сначала начните новую игру.")
+RuntimeError: Сначала начните новую игру.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | WARNING | VALIDATION | Некорректный ход компьютера: 'Неизвестный ход'
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 114, in play_round
+    raise ValueError("Некорректный ход компьютера.")
+ValueError: Некорректный ход компьютера.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Бумага'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Бумага
+30.11.2026 09:07:17 | INFO | ROUND | №1 | Игрок=Бумага | Компьютер=Бумага | Результат=draw | Счёт=0:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Ничья | Счёт 0:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Колодец'
+30.11.2026 09:07:17 | WARNING | VALIDATION | Неизвестный ход игрока: 'Колодец'
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 108, in play_round
+    raise ValueError("Выберите Камень, Ножницы или Бумагу.")
+ValueError: Выберите Камень, Ножницы или Бумагу.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 0
+30.11.2026 09:07:17 | WARNING | VALIDATION | Недопустимая цель: 0
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 4
+30.11.2026 09:07:17 | WARNING | VALIDATION | Недопустимая цель: 4
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 11
+30.11.2026 09:07:17 | WARNING | VALIDATION | Недопустимая цель: 11
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: '3'
+30.11.2026 09:07:17 | WARNING | VALIDATION | Недопустимая цель: '3'
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: None
+30.11.2026 09:07:17 | WARNING | VALIDATION | Недопустимая цель: None
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 10
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 10 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.stop | START
+30.11.2026 09:07:17 | INFO | GAME | STOP | Досрочная остановка | Счёт 5:0 | Раундов: 5
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.summary | START
+30.11.2026 09:07:17 | INFO | OUTPUT | Состояние игры: {'target_score': 10, 'player_score': 5, 'computer_score': 0, 'round_number': 5, 'active': False, 'winner': None}
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.summary | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.stop | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:17 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:07:17 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:17 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:17 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:17 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:17 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:17 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:17 | WARNING | VALIDATION | Ход отклонён: игра не активна
+30.11.2026 09:07:17 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 105, in play_round
+    raise RuntimeError("Сначала начните новую игру.")
+RuntimeError: Сначала начните новую игру.
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.__init__ | START
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:07:38 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._build_interface | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._card | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._label | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._build_interface | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: disabled
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Ожидание
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | APP | Интерфейс создан
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.__init__ | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | START
+30.11.2026 09:07:38 | INFO | INPUT | Выбор цели: 3 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Выбрана игра до 3 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | START
+30.11.2026 09:07:38 | INFO | INPUT | Запуск новой игры, цель: 3
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:38 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:07:38 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 0:0, цель: 3
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Игра идёт
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: normal
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Новая партия запущена
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 1:0, цель: 3
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 1 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 2:0, цель: 3
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 2 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 3:0, цель: 3
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 3 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._finish_game | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: disabled
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Партия завершена
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | GAME | FINISH | Победитель=player | Счёт=3 : 0 | Раундов=3
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._finish_game | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | START
+30.11.2026 09:07:38 | INFO | INPUT | Выбор цели: 5 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Выбрана игра до 5 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | START
+30.11.2026 09:07:38 | INFO | INPUT | Запуск новой игры, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:38 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:07:38 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 0:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Игра идёт
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: normal
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Новая партия запущена
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 1:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 1 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 2:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 2 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 3:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 3 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 4:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 4 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 5:0, цель: 5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 5 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._finish_game | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: disabled
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Партия завершена
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | GAME | FINISH | Победитель=player | Счёт=5 : 0 | Раундов=5
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._finish_game | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | START
+30.11.2026 09:07:38 | INFO | INPUT | Выбор цели: 10 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Выбрана игра до 10 побед
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.choose_target | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | START
+30.11.2026 09:07:38 | INFO | INPUT | Запуск новой игры, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:07:38 | INFO | INPUT | Целевое количество побед: 10
+30.11.2026 09:07:38 | INFO | GAME | START | Игра до 10 побед
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 0:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Игра идёт
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: normal
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Новая партия запущена
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.start_game | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 1:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 1 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 2:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 2 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 3:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 3 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 4:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 4 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | START
+30.11.2026 09:07:38 | INFO | INPUT | Игрок выбрал: Камень
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:07:38 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:07:38 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:07:38 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Счёт: 5:0, цель: 10
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_score | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Раунд за вами | Вы: камень  ·  Компьютер: ножницы  ·  Счёт: 5 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.play_move | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.stop_game | START
+30.11.2026 09:07:38 | INFO | INPUT | Пользователь запросил остановку игры
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.stop | START
+30.11.2026 09:07:38 | INFO | GAME | STOP | Досрочная остановка | Счёт 5:0 | Раундов: 5
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.summary | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Состояние игры: {'target_score': 10, 'player_score': 5, 'computer_score': 0, 'round_number': 5, 'active': False, 'winner': None}
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.summary | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | GameEngine.stop | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | START
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._refresh_target_buttons | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Игровые элементы: disabled
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_game_controls | SUCCESS
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | START
+30.11.2026 09:07:38 | INFO | OUTPUT | Статус: Остановлено
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp._set_status | SUCCESS
+30.11.2026 09:07:38 | INFO | OUTPUT | Досрочная остановка | Счёт: 5 : 0
+30.11.2026 09:07:38 | INFO | METHOD | RockPaperScissorsApp.stop_game | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | WARNING | VALIDATION | Некорректный ход компьютера: 'Неизвестный ход'
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 114, in play_round
+    raise ValueError("Некорректный ход компьютера.")
+ValueError: Некорректный ход компьютера.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:08:15 | INFO | ROUND | №1 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:1
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:1
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:08:15 | INFO | ROUND | №2 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:2
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:2
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:08:15 | INFO | ROUND | №3 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:3
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:3
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:08:15 | INFO | ROUND | №4 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:4
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:4
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:08:15 | INFO | ROUND | №5 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:5
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:5
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Бумага'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Бумага
+30.11.2026 09:08:15 | INFO | ROUND | №1 | Игрок=Бумага | Компьютер=Бумага | Результат=draw | Счёт=0:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Ничья | Счёт 0:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Колодец'
+30.11.2026 09:08:15 | WARNING | VALIDATION | Неизвестный ход игрока: 'Колодец'
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 108, in play_round
+    raise ValueError("Выберите Камень, Ножницы или Бумагу.")
+ValueError: Выберите Камень, Ножницы или Бумагу.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 0
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: 0
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 4
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: 4
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 11
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: 11
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: '3'
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: '3'
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: ''
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: ''
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: None
+30.11.2026 09:08:15 | WARNING | VALIDATION | Недопустимая цель: None
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 10
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 10 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.stop | START
+30.11.2026 09:08:15 | INFO | GAME | STOP | Досрочная остановка | Счёт 5:0 | Раундов: 5
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.summary | START
+30.11.2026 09:08:15 | INFO | OUTPUT | Состояние игры: {'target_score': 10, 'player_score': 5, 'computer_score': 0, 'round_number': 5, 'active': False, 'winner': None}
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.summary | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.stop | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:08:15 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:08:15 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:08:15 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:08:15 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:08:15 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:08:15 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:08:15 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:08:15 | WARNING | VALIDATION | Ход отклонён: игра не активна
+30.11.2026 09:08:15 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 105, in play_round
+    raise RuntimeError("Сначала начните новую игру.")
+RuntimeError: Сначала начните новую игру.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | WARNING | VALIDATION | Некорректный ход компьютера: 'Неизвестный ход'
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 114, in play_round
+    raise ValueError("Некорректный ход компьютера.")
+ValueError: Некорректный ход компьютера.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:09:01 | INFO | ROUND | №1 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:1
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:1
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:09:01 | INFO | ROUND | №2 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:2
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:2
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:09:01 | INFO | ROUND | №3 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:3
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:3
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:09:01 | INFO | ROUND | №4 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:4
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:4
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Ножницы'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Камень
+30.11.2026 09:09:01 | INFO | ROUND | №5 | Игрок=Ножницы | Компьютер=Камень | Результат=computer | Счёт=0:5
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за компьютером | Счёт 0:5
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Бумага'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Бумага
+30.11.2026 09:09:01 | INFO | ROUND | №1 | Игрок=Бумага | Компьютер=Бумага | Результат=draw | Счёт=0:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Ничья | Счёт 0:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Колодец'
+30.11.2026 09:09:01 | WARNING | VALIDATION | Неизвестный ход игрока: 'Колодец'
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 108, in play_round
+    raise ValueError("Выберите Камень, Ножницы или Бумагу.")
+ValueError: Выберите Камень, Ножницы или Бумагу.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 0
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: 0
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 4
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: 4
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 11
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: 11
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: '3'
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: '3'
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: ''
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: ''
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: None
+30.11.2026 09:09:01 | WARNING | VALIDATION | Недопустимая цель: None
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.start | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 87, in start
+    raise ValueError("Выберите игру до 3, 5 или 10 побед.")
+ValueError: Выберите игру до 3, 5 или 10 побед.
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 10
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 10 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.stop | START
+30.11.2026 09:09:01 | INFO | GAME | STOP | Досрочная остановка | Счёт 5:0 | Раундов: 5
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.summary | START
+30.11.2026 09:09:01 | INFO | OUTPUT | Состояние игры: {'target_score': 10, 'player_score': 5, 'computer_score': 0, 'round_number': 5, 'active': False, 'winner': None}
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.summary | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.stop | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 3
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 3 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | START
+30.11.2026 09:09:01 | INFO | INPUT | Целевое количество побед: 5
+30.11.2026 09:09:01 | INFO | GAME | START | Игра до 5 побед
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.start | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №1 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=1:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 1:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №2 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=2:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 2:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №3 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=3:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 3:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №4 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=4:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 4:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | INFO | GENERATED | Ход компьютера: Ножницы
+30.11.2026 09:09:01 | INFO | ROUND | №5 | Игрок=Камень | Компьютер=Ножницы | Результат=player | Счёт=5:0
+30.11.2026 09:09:01 | INFO | OUTPUT | Раунд за вами | Счёт 5:0
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | START
+30.11.2026 09:09:01 | INFO | GAME_ENGINE | Создан игровой движок
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.__init__ | SUCCESS
+30.11.2026 09:09:01 | INFO | METHOD | GameEngine.play_round | START
+30.11.2026 09:09:01 | INFO | INPUT | Ход игрока: 'Камень'
+30.11.2026 09:09:01 | WARNING | VALIDATION | Ход отклонён: игра не активна
+30.11.2026 09:09:01 | ERROR | METHOD | GameEngine.play_round | ERROR
+Traceback (most recent call last):
+  File "/mnt/data/project/main.py", line 46, in wrapper
+    result = method(*args, **kwargs)
+  File "/mnt/data/project/main.py", line 105, in play_round
+    raise RuntimeError("Сначала начните новую игру.")
+RuntimeError: Сначала начните новую игру.
